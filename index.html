@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="CIS300 sample website project about hiking resources and tips." />
+  <meta name="author" content="Student Name" />
+  <title>Hiking Hub — Home</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Hiking Hub</h1>
+    <p class="tagline">Gear, trails, and tips for weekend hikers</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Trails</a></li>
+        <li><a href="gallery.html">Gear & Media</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="sunset-hike.jpg" alt="Hiker on a ridge" />
+      <h2>Welcome to Hiking Hub</h2>
+      <p>This site collects trail guides, recommended gear, and short videos to help you enjoy safe and fun hikes.</p>
+    </section>
+
+    <section>
+      <h3>Quick Trail Stats</h3>
+      <!-- Table requirement: 3 columns, header row, 3+ data rows -->
+      <table>
+        <thead>
+          <tr>
+            <th>Trail</th>
+            <th>Distance</th>
+            <th>Difficulty</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Camelback Mountain – Echo Canyon (Phoenix)</td><td>5.4 mi</td><td>Moderate</td></tr>
+          <tr><td>West Fork Trail (Sedona)</td><td>2.1 mi</td><td>Easy</td></tr>
+          <tr><td>Bell Rock Loop (Sedona)</td><td>8.7 mi</td><td>Hard</td></tr>
+		  <tr><td>Piestewa Peak Summit Trail (Phoenix)</td><td>8.7 mi</td><td>Hard</td></tr>
+		  <tr><td>Tom’s Thumb Trail (Scottsdale)</td><td>2.5 mi</td><td>Moderate</td></tr>
+		  <tr><td>Brown’s Ranch Loop (Scottsdale)</td><td>3.1 mi</td><td>Hard</td></tr>
+        </tbody>
+      </table>
+      <p>Use the table above to compare quick trail stats at a glance. More detail is available on the <a href="about.html">About Trails</a> page.</p>
+    </section>
+
+    <section>
+      <h3>Featured Video</h3>
+      <!-- Video requirement: use <video> tag so instructor can find it easily -->
+          <iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/rxKetbHsW0I"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Hiking Hub. <a href="contact.html">Contact</a></p>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>
